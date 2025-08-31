@@ -17,13 +17,13 @@ toggleButton.addEventListener('click', () => {
   if (body.classList.contains('dark')) {
     body.style.background = '#121212';
     body.style.color = 'white';
-    document.querySelectorAll('.project').forEach(p => {
+    document.querySelectorAll('.project-card').forEach(p => {
       p.style.background = '#1e1e1e';
     });
   } else {
     body.style.background = '#f4f4f4';
     body.style.color = '#333';
-    document.querySelectorAll('.project').forEach(p => {
+    document.querySelectorAll('.project-card').forEach(p => {
       p.style.background = '#f8f9fa';
     });
   }
